@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer | PHP, React.js & Vue.js</h3>
 
 <p align="center">
-  🔭 Currently building production features across PHP/Laravel, React.js, and Vue.js at <a href="https://github.com/ColoredCow">ColoredCow</a><br/>
+  🔭 Currently building production features across PHP/Laravel, React.js, and Vue.js <br/>
   🌱 Currently exploring Spring Boot and AWS serverless (Lambda/SAM)<br/>
   💬 Ask me about PHP/Laravel, React.js, MySQL performance tuning, or WooCommerce<br/>
   📫 Reach me at <a href="mailto:lavishrawat2001@gmail.com">lavishrawat2001@gmail.com</a> or on <a href="https://www.linkedin.com/in/lavish-rawat-966403252">LinkedIn</a>
